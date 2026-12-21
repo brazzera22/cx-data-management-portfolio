@@ -31,3 +31,9 @@ Proyek portofolio end-to-end yang mensimulasikan pengelolaan data operasional **
 ```bash
 pip install -r requirements.txt
 python scripts/automate_data_cleaning.py
+```
+
+## Dashboard Preview
+![CX Dashboard Preview](images/dashboard_preview.png)
+
+- **Live Dashboard:** [Lihat di Looker Studio](https://datastudio.google.com/reporting/263d5561-33a2-4500-a947-065ebe1fa710)
