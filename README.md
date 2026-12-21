@@ -1,7 +1,6 @@
-# cx-data-management-portfolio
-End-to-end Customer Experience Data Management: Python Automation, PostgreSQL, and Looker Studio KPI Dashboard.
-
 # Customer Experience (CX) Data Management Portfolio
+
+End-to-end Customer Experience Data Management: Python Automation, PostgreSQL, and Looker Studio KPI Dashboard.
 
 Proyek portofolio end-to-end yang mensimulasikan pengelolaan data operasional **Customer Experience** mulai dari validasi kualitas data, penyimpanan di database relasional (**PostgreSQL**), analisis KPI dengan **SQL**, hingga visualisasi dashboard.
 
@@ -15,10 +14,10 @@ Proyek portofolio end-to-end yang mensimulasikan pengelolaan data operasional **
 `Raw CSV` → `Python (Data Cleaning & SLA Validation)` → `PostgreSQL` → `SQL KPI Queries` → `Looker Studio Dashboard`
 
 ## Struktur Folder
-- `data/` : Dataset mentah (`raw_cx_tickets.csv`) dan hasil validasi.
+- `data/` : Dataset mentah (`raw_cx_tickets.csv`) dan hasil validasi (`clean_cx_tickets.csv`).
 - `scripts/` : Skrip Python untuk pembersihan data & klasifikasi SLA/NPS otomatis.
 - `sql/` : Skema tabel PostgreSQL & query perhitungan KPI tim/individu.
-- `images/` : Tangkapan layar dashboard *(tambahkan setelah dashboard selesai)*.
+- `images/` : Tangkapan layar dashboard (`dashboard_preview.png`).
 
 ## Metrik Utama (KPI)
 | KPI | Deskripsi |
