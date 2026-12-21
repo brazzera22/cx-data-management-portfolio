@@ -1,0 +1,11 @@
+ticket_id,created_at,resolved_at,agent_name,channel,issue_category,priority,status,csat_score,nps_score,resolution_time_mins,sla_status,nps_category
+TKT-1001,2026-11-01 08:15:00,2026-11-01 10:30:00,Rani Pratama,Email,Faktur Pajak,High,Closed,5.0,9.0,135.0,Met,Promoter
+TKT-1002,2026-11-01 09:00:00,2026-11-01 14:45:00,Budi Santoso,Live Chat,Laporan Keuangan,Medium,Closed,4.0,8.0,345.0,Met,Passive
+TKT-1003,2026-11-01 09:30:00,2026-11-02 11:00:00,Siti Aminah,Whatsapp,Login & Akses,High,Closed,2.0,4.0,1530.0,Breached,Detractor
+TKT-1004,2026-11-01 10:20:00,2026-11-01 11:10:00,Rani Pratama,Live Chat,Integrasi Api,Low,Closed,5.0,10.0,50.0,Met,Promoter
+TKT-1005,2026-11-02 08:00:00,,Budi Santoso,Email,Billing & Subscription,High,Open,,,,In Progress,
+TKT-1006,2026-11-02 08:45:00,2026-11-02 09:30:00,Dimas Wijaya,Whatsapp,Faktur Pajak,Medium,Closed,5.0,9.0,45.0,Met,Promoter
+TKT-1007,2026-11-02 11:15:00,2026-11-02 16:00:00,Siti Aminah,Email,Laporan Keuangan,Medium,Closed,3.0,6.0,285.0,Met,Detractor
+TKT-1008,2026-11-03 09:10:00,2026-11-03 10:00:00,Rani Pratama,Live Chat,Login & Akses,High,Closed,5.0,10.0,50.0,Met,Promoter
+TKT-1009,2026-11-03 13:20:00,2026-11-04 09:00:00,Dimas Wijaya,Whatsapp,Integrasi Api,High,Closed,4.0,7.0,1180.0,Breached,Passive
+TKT-1010,2026-11-04 08:30:00,2026-11-04 09:15:00,Budi Santoso,Live Chat,Faktur Pajak,Low,Closed,5.0,9.0,45.0,Met,Promoter
